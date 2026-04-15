@@ -1,0 +1,2 @@
+class UjiCoba:
+  pass
